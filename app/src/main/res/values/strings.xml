@@ -1,0 +1,467 @@
+<resources>
+    <string name="app_name">SmartRemind</string>
+
+    <!-- Common -->
+    <string name="nav_back">Back</string>
+    <string name="action_settings">Settings</string>
+
+    <!-- Quick capture (main screen) -->
+    <string name="capture_hint">Add a task…</string>
+    <string name="capture_save">Save</string>
+    <string name="capture_expand">More options</string>
+    <string name="capture_collapse">Fewer options</string>
+    <string name="capture_type_label">Type</string>
+    <string name="capture_impact_label">Impact</string>
+    <string name="capture_urgency_label">Urgency</string>
+    <string name="capture_notes_hint">Notes (optional)</string>
+    <string name="capture_tags_label">Tags</string>
+    <string name="capture_tag_input_hint">Tag name</string>
+    <string name="capture_add_tag">Add tag</string>
+    <string name="capture_remove_tag">Remove tag</string>
+    <string name="capture_cost_label">Cost</string>
+    <string name="capture_pick_date">Pick date</string>
+    <string name="capture_pick_time">Pick time</string>
+    <string name="capture_clear_date">Clear date</string>
+    <string name="capture_clear_time">Clear time</string>
+
+    <!-- Task types: plain-language UI labels (D-38); enum constant names are unrelated wire format (D-34) -->
+    <string name="task_type_event">Event</string>
+    <string name="task_type_anniversary">Anniversary (yearly)</string>
+    <string name="task_type_deadline">Deadline</string>
+    <string name="task_type_window">Date not known yet</string>
+    <string name="task_type_nag">Repeat until done</string>
+    <string name="task_type_recurring">Regular schedule</string>
+    <string name="task_type_consumable">Supply / stock</string>
+    <string name="task_type_someday">Someday (no reminders)</string>
+
+    <!-- Tag filter -->
+    <string name="tag_filter_all">All</string>
+
+    <string name="list_priority_legend_label">Priority</string>
+
+    <!-- Main list sections -->
+    <string name="section_overdue">Overdue</string>
+    <string name="section_today">Today</string>
+    <string name="section_upcoming">Upcoming</string>
+    <string name="section_someday">Someday</string>
+    <string name="list_empty">Nothing here yet</string>
+
+    <!-- Task item actions -->
+    <string name="action_done">Done</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_snooze">Snooze</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="snoozed_until_label">Snoozed until %1$s</string>
+
+    <plurals name="snooze_minutes">
+        <item quantity="one">in %d minute</item>
+        <item quantity="few">in %d minutes</item>
+        <item quantity="many">in %d minutes</item>
+        <item quantity="other">in %d minutes</item>
+    </plurals>
+    <plurals name="snooze_hours">
+        <item quantity="one">in %d hour</item>
+        <item quantity="few">in %d hours</item>
+        <item quantity="many">in %d hours</item>
+        <item quantity="other">in %d hours</item>
+    </plurals>
+    <plurals name="snooze_days">
+        <item quantity="one">in %d day</item>
+        <item quantity="few">in %d days</item>
+        <item quantity="many">in %d days</item>
+        <item quantity="other">in %d days</item>
+    </plurals>
+
+    <!-- Task detail / edit screen -->
+    <string name="detail_title">Edit task</string>
+    <string name="detail_save">Save</string>
+    <string name="detail_delete">Delete</string>
+    <string name="detail_delete_confirm_title">Delete this task?</string>
+    <string name="detail_delete_confirm_message">This can\'t be undone.</string>
+    <string name="detail_delete_confirm_confirm">Delete</string>
+    <string name="detail_delete_confirm_cancel">Cancel</string>
+    <string name="detail_section_common">Details</string>
+    <string name="detail_section_schedule">Schedule</string>
+    <string name="detail_section_recurrence">Recurrence</string>
+    <string name="detail_section_consumable">Stock</string>
+    <string name="detail_section_meter">Meter</string>
+    <string name="detail_section_tags">Tags</string>
+
+    <string name="field_title">Title</string>
+    <string name="field_notes">Notes</string>
+    <!-- M7: per-task alarm mode (D-42) -->
+    <string name="field_alarm_mode">Ring as alarm</string>
+    <string name="field_impact">Impact</string>
+    <string name="field_urgency">Urgency</string>
+
+    <!-- D-39: impact/urgency word labels shown with the 0-3 number -->
+    <string name="impact_level_0">None / trivial</string>
+    <string name="impact_level_1">Minor</string>
+    <string name="impact_level_2">Important</string>
+    <string name="impact_level_3">Critical</string>
+    <string name="urgency_level_0">Whenever</string>
+    <string name="urgency_level_1">Normal</string>
+    <string name="urgency_level_2">Soon</string>
+    <string name="urgency_level_3">Now</string>
+    <string name="field_cost">Estimated cost</string>
+    <string name="field_due_date">Due date</string>
+    <string name="field_due_time">Due time (empty = all-day)</string>
+    <string name="field_not_before">Not before</string>
+    <string name="field_rec_freq">Frequency</string>
+    <string name="field_rec_interval">Every (N)</string>
+    <string name="field_rec_anchor">Anchor</string>
+    <string name="field_rec_days_of_week">Days of week</string>
+    <string name="field_rec_day_of_month">Day of month</string>
+    <string name="field_rec_times_of_day">Times of day</string>
+    <string name="field_rec_add_time">Add time</string>
+    <string name="field_rec_end_date">End date (optional)</string>
+    <string name="field_nag_interval_hours">Repeat every (hours)</string>
+    <string name="field_stock_qty">Stock quantity</string>
+    <string name="field_dose_per_intake">Dose per intake</string>
+    <string name="field_restock_lead_days">Remind before run-out (days)</string>
+    <string name="field_stock_recorded_at_value">Stock last recorded: %1$s</string>
+    <string name="field_meter_name">Meter name</string>
+    <string name="field_meter_interval">Meter interval</string>
+    <string name="field_last_done_meter">Last done meter reading</string>
+    <string name="field_window_hint">Hint (e.g. usually Sep–Nov)</string>
+
+    <string name="rec_freq_daily">Daily</string>
+    <string name="rec_freq_weekly">Weekly</string>
+    <string name="rec_freq_monthly">Monthly</string>
+    <string name="rec_freq_yearly">Yearly</string>
+    <string name="rec_anchor_calendar">Calendar (fixed schedule)</string>
+    <string name="rec_anchor_completion">Completion (since last done)</string>
+
+    <string name="day_mo">Mon</string>
+    <string name="day_tu">Tue</string>
+    <string name="day_we">Wed</string>
+    <string name="day_th">Thu</string>
+    <string name="day_fr">Fri</string>
+    <string name="day_sa">Sat</string>
+    <string name="day_su">Sun</string>
+
+    <string name="reminder_offset_add">Add reminder</string>
+    <string name="reminder_offset_at_due">At due time</string>
+    <string name="reminder_offset_mode_before">Before due</string>
+    <string name="reminder_offset_mode_at_due">At due</string>
+    <string name="reminder_offset_amount_label">Amount</string>
+    <string name="reminder_offset_unit_label">Unit</string>
+    <string name="reminder_offset_unit_minutes">Minutes</string>
+    <string name="reminder_offset_unit_hours">Hours</string>
+    <string name="reminder_offset_unit_days">Days</string>
+    <string name="reminder_offset_unit_weeks">Weeks</string>
+    <string name="reminder_offset_before_due_suffix">before due</string>
+    <string name="reminder_offset_error_range">Enter a whole number from 1 up to about a year</string>
+    <string name="reminder_offset_invalid">Invalid value \"%1$s\" — tap to remove</string>
+
+    <plurals name="reminder_offset_minutes_before">
+        <item quantity="one">%d minute before due</item>
+        <item quantity="few">%d minutes before due</item>
+        <item quantity="many">%d minutes before due</item>
+        <item quantity="other">%d minutes before due</item>
+    </plurals>
+    <plurals name="reminder_offset_hours_before">
+        <item quantity="one">%d hour before due</item>
+        <item quantity="few">%d hours before due</item>
+        <item quantity="many">%d hours before due</item>
+        <item quantity="other">%d hours before due</item>
+    </plurals>
+    <plurals name="reminder_offset_days_before">
+        <item quantity="one">%d day before due</item>
+        <item quantity="few">%d days before due</item>
+        <item quantity="many">%d days before due</item>
+        <item quantity="other">%d days before due</item>
+    </plurals>
+    <plurals name="reminder_offset_weeks_before">
+        <item quantity="one">%d week before due</item>
+        <item quantity="few">%d weeks before due</item>
+        <item quantity="many">%d weeks before due</item>
+        <item quantity="other">%d weeks before due</item>
+    </plurals>
+
+    <!-- Settings screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_language">Language</string>
+    <string name="lang_system">System default</string>
+    <string name="settings_section_quiet_hours">Quiet hours</string>
+    <string name="settings_quiet_hours_start_value">Start: %1$s</string>
+    <string name="settings_quiet_hours_end_value">End: %1$s</string>
+    <string name="settings_section_defaults">Defaults</string>
+    <string name="settings_default_all_day_time_value">Default all-day reminder time: %1$s</string>
+    <string name="settings_currency">Currency</string>
+    <string name="settings_section_snooze">Snooze presets</string>
+    <string name="settings_add_snooze_preset">Add preset (minutes)</string>
+    <string name="settings_section_reminder_offsets">Default reminder lead times</string>
+
+    <!-- M6 part 1.5: tag management (D-41) -->
+    <string name="settings_section_tags">Tags</string>
+    <string name="settings_tags_empty">No tags yet</string>
+    <string name="settings_tags_delete_tag">Delete tag</string>
+    <string name="settings_tags_delete_confirm_title">Delete #%1$s?</string>
+    <string name="settings_tags_delete_confirm_message">This removes the tag from every task. This can\'t be undone.</string>
+    <string name="settings_tags_close">Close</string>
+    <plurals name="settings_tags_count">
+        <item quantity="one">%d tag</item>
+        <item quantity="few">%d tags</item>
+        <item quantity="many">%d tags</item>
+        <item quantity="other">%d tags</item>
+    </plurals>
+
+    <string name="settings_section_backup">Backup</string>
+    <string name="settings_auto_backup">Auto-backup</string>
+    <string name="settings_auto_backup_subtitle">Daily backup to your chosen folder, keeps the last 7</string>
+    <string name="settings_backup_folder_label">Backup folder:</string>
+    <string name="settings_backup_folder_not_set">Not set — tap to choose</string>
+    <string name="settings_backup_folder_value">%1$s</string>
+    <string name="settings_backup_now">Back up now</string>
+    <string name="settings_backup_now_success">Backup saved</string>
+    <string name="settings_backup_now_failure">Backup failed</string>
+    <string name="settings_backup_no_folder">Choose a backup folder first</string>
+    <string name="settings_export_data">Export data</string>
+    <string name="settings_export_success">Export saved</string>
+    <string name="settings_export_failure">Export failed</string>
+    <string name="settings_import_data">Import data</string>
+    <string name="settings_import_confirm_title">Replace all data?</string>
+    <string name="settings_import_confirm_message">This will replace everything on this device with the imported file. This can\'t be undone.</string>
+    <string name="settings_import_confirm_confirm">Import</string>
+    <string name="settings_import_confirm_cancel">Cancel</string>
+    <string name="settings_import_success">Import complete</string>
+    <string name="settings_import_failure">Import failed</string>
+    <string name="settings_import_error_malformed">This file isn\'t a valid SmartRemind backup</string>
+    <string name="settings_import_error_unsupported_schema">This backup was made by a newer version of the app</string>
+    <string name="settings_import_error_safety_export_failed">Couldn\'t save a safety copy — import cancelled</string>
+
+    <plurals name="import_count_tasks">
+        <item quantity="one">%d task</item>
+        <item quantity="few">%d tasks</item>
+        <item quantity="many">%d tasks</item>
+        <item quantity="other">%d tasks</item>
+    </plurals>
+    <plurals name="import_count_reminder_rules">
+        <item quantity="one">%d reminder</item>
+        <item quantity="few">%d reminders</item>
+        <item quantity="many">%d reminders</item>
+        <item quantity="other">%d reminders</item>
+    </plurals>
+    <plurals name="import_count_tags">
+        <item quantity="one">%d tag</item>
+        <item quantity="few">%d tags</item>
+        <item quantity="many">%d tags</item>
+        <item quantity="other">%d tags</item>
+    </plurals>
+    <plurals name="import_count_completions">
+        <item quantity="one">%d completion log entry</item>
+        <item quantity="few">%d completion log entries</item>
+        <item quantity="many">%d completion log entries</item>
+        <item quantity="other">%d completion log entries</item>
+    </plurals>
+    <plurals name="import_count_meter_readings">
+        <item quantity="one">%d meter reading</item>
+        <item quantity="few">%d meter readings</item>
+        <item quantity="many">%d meter readings</item>
+        <item quantity="other">%d meter readings</item>
+    </plurals>
+
+    <!-- Alarms & notifications (M3 STEP 7) -->
+    <string name="settings_section_alarms_notifications">Alarms &amp; notifications</string>
+    <string name="settings_notifications_permission">Notification permission</string>
+    <string name="settings_notifications_granted">Granted</string>
+    <string name="settings_notifications_not_granted">Not granted — tap to enable</string>
+    <string name="settings_exact_alarms">Exact alarms</string>
+    <string name="settings_exact_alarms_subtitle">Uses precise timing for reminders (may need an extra permission)</string>
+    <string name="settings_exact_alarms_needs_grant">Tap to grant permission in system settings</string>
+    <string name="settings_battery_optimization">Battery optimization</string>
+    <string name="settings_battery_optimization_ignored">Not restricted</string>
+    <string name="settings_battery_optimization_restricted">Restricted — tap to allow background alarms</string>
+    <string name="settings_default_snooze_duration">Default snooze duration (minutes)</string>
+    <string name="settings_default_snooze_duration_value">Currently: %1$s</string>
+
+    <!-- Notifications (M3) -->
+    <string name="channel_reminders_name">Reminders</string>
+    <string name="channel_reminders_description">Task and event reminders</string>
+    <string name="channel_nag_name">Nagging reminders</string>
+    <string name="channel_nag_description">Repeating reminders until done</string>
+    <string name="channel_overdue_summary_name">Overdue summary</string>
+    <string name="channel_overdue_summary_description">Summary of reminders missed while your device was off or asleep</string>
+    <string name="channel_alarm_name">Alarms</string>
+    <string name="channel_alarm_description">Ring-as-alarm reminders — loud, ignores quiet hours</string>
+    <plurals name="overdue_summary_title">
+        <item quantity="one">%d overdue reminder</item>
+        <item quantity="few">%d overdue reminders</item>
+        <item quantity="many">%d overdue reminders</item>
+        <item quantity="other">%d overdue reminders</item>
+    </plurals>
+
+    <!-- M4: WINDOW -> DEADLINE conversion (D-25) -->
+    <string name="detail_section_date_learned">Date learned</string>
+    <string name="detail_date_learned_pick">Pick date</string>
+    <string name="detail_convert_to_deadline">Convert to deadline</string>
+
+    <!-- M4: CONSUMABLE restock (D-26) -->
+    <string name="field_remaining_stock_value">Remaining: %1$.1f</string>
+    <string name="field_run_out_date_value">Runs out: %1$s</string>
+    <string name="detail_restock_action">Restock</string>
+    <string name="detail_restock_dialog_title">How many did you buy?</string>
+    <string name="detail_restock_dialog_hint">Quantity</string>
+
+    <!-- M4: main list entry points -->
+    <string name="action_meter_readings">Meter readings</string>
+    <string name="action_weekly_review">Weekly review</string>
+
+    <!-- M4: Meter readings screen (D-27) -->
+    <string name="meter_readings_title">Meter readings</string>
+    <string name="meter_name_hint">Meter name</string>
+    <string name="meter_value_hint">Value</string>
+    <string name="meter_add_reading">Add reading</string>
+    <string name="meter_empty">No meter readings yet</string>
+    <string name="meter_task_delta_value">%1$s — %2$s since last done</string>
+    <string name="meter_seed_task_title">Log your %1$s reading</string>
+
+    <!-- M4: Weekly review screen (D-28) -->
+    <string name="weekly_review_title">Weekly review</string>
+    <string name="weekly_review_section_someday">Someday</string>
+    <string name="weekly_review_section_stale">Stale</string>
+    <string name="weekly_review_section_windows">Windows</string>
+    <string name="weekly_review_empty">Nothing to review</string>
+    <string name="weekly_review_archive">Archive</string>
+    <string name="weekly_review_task_title">Weekly review</string>
+
+    <!-- M6: contextual help system (D-40) -->
+    <string name="help_close">Close</string>
+    <string name="field_type">Type</string>
+    <string name="field_reminder_offsets">Reminders</string>
+
+    <string name="help_type_picker_title">Task types</string>
+    <string name="help_type_event">A fixed date and time you want to be reminded about, like an appointment or a call.</string>
+    <string name="help_type_anniversary">A date that repeats every year, like a birthday — reminders lead up to it each year.</string>
+    <string name="help_type_deadline">A hard due date, with reminders that get more frequent as it gets closer.</string>
+    <string name="help_type_window">Date not known yet: you know a deadline is coming but not when; the app reminds you to check, and converts to a Deadline once you learn the date.</string>
+    <string name="help_type_nag">Repeats on a short cycle until you mark it done — good for things you keep putting off.</string>
+    <string name="help_type_recurring">Repeats on a regular schedule, like daily medicine or watering plants every few days.</string>
+    <string name="help_type_consumable">Tracks a supply that runs low over time and reminds you to restock before it runs out.</string>
+    <string name="help_type_someday">No date and no alarms — just something to revisit during your weekly review.</string>
+
+    <string name="help_impact">Impact is what happens if you skip this — higher impact should get attention regardless of timing.</string>
+    <string name="help_urgency">Urgency is how soon it matters. The score also grows on its own as the due date gets closer.</string>
+
+    <string name="help_reminder_offsets">Each reminder fires a set amount of time before the due date. Add as many as you like, or choose \"At due\" for one right at the deadline.</string>
+    <string name="help_not_before">The task stays invisible and silent until this date — nothing will remind you before then.</string>
+    <string name="help_recurrence_interval">\"Every 2\" together with a day (e.g. Friday) means every second Friday. The end date is optional — it\'s when the repetition stops; leave it blank to repeat indefinitely.</string>
+    <string name="help_window">Use the hint to jot down roughly when this usually happens (e.g. \"usually Sep–Nov\"). Once you learn the actual date, enter it above and tap \"Date learned\" to convert this into a Deadline.</string>
+    <string name="help_meter">Name links this task to its readings in the Meter readings screen. Interval is in the same units as those readings. Last done is the meter\'s value at the last completion — an estimate is fine.</string>
+    <string name="help_consumable">Stock is how much you currently have. Dose per intake is how much is used each time. Lead days is how many days before running out you want the first reminder.</string>
+    <string name="help_tags">Tags are shared labels like #shop or #home — tap an existing one to add it, or type a new name to create one.</string>
+    <string name="help_priority_chip">The number is the task\'s priority score (0–100): it combines impact, urgency, and how close the due date is. Gray is low, blue is medium, orange is high, and red is very high or overdue.</string>
+    <string name="help_weekly_review">A weekly pass through anything easy to forget: Someday items, tasks that have gone stale, and Window tasks waiting for a date. For each one, decide whether to do it, snooze it, delete it, or just leave it for next time.</string>
+    <string name="help_alarm_mode">Rings like an alarm clock instead of a normal notification — loud, shows on the lock screen, and ignores quiet hours. Lead-time reminders and (for Deadlines) the escalation reminders still arrive as normal notifications.</string>
+
+    <string name="help_settings_quiet_hours">No reminders will sound during these hours; anything due then is delivered right after quiet hours end.</string>
+    <string name="help_settings_reminder_offsets">These are the default lead times used when you create a new Event, Anniversary, or Deadline — you can still change them per task.</string>
+    <string name="help_settings_snooze">These are the quick options shown when you tap Snooze on a reminder. The default duration is used by the Snooze action on notifications, which doesn\'t ask which one to use.</string>
+    <string name="help_settings_exact_alarms">Exact alarms fire at the precise minute; without this, Android may delay a reminder by a few minutes to save battery.</string>
+    <string name="help_settings_auto_backup">Automatically saves a backup of everything to your chosen folder once a day, keeping the last 7 copies.</string>
+    <!-- Assistant (M-D) -->
+    <string name="assistant_title">Assistant</string>
+    <string name="assistant_open">Assistant</string>
+    <string name="assistant_input_hint">Ask me, or tell me a reminder…</string>
+    <string name="assistant_send">Send</string>
+    <string name="assistant_empty">Ask me to remind you about something — say it however you like.</string>
+    <!-- Theme (in-app switch) -->
+    <string name="settings_section_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="meter_readings_explanation">Meter readings track something measured by a number, like your car’s odometer. A reminder can then come due by distance as well as time — for example an oil change every 10,000 km or once a year. If you don’t track anything like that, you can ignore this.</string>
+    <string name="assistant_voice">Speak</string>
+    <string name="assistant_new_chat">New chat</string>
+    <string name="assistant_undo">Undo</string>
+    <string name="assistant_undone">Undone</string>
+    <string name="assistant_confirm_label">Please check</string>
+    <string name="assistant_alarm_on">Alarm set</string>
+    <string name="assistant_alarm_off">Without alarm</string>
+    <string name="assistant_fires_at">Reminder at %1$s</string>
+    <string name="assistant_wont_ring">Won\'t ring — no time is set. Ask the assistant to fix it.</string>
+    <string name="assistant_alarm_blocked">Your phone is blocking alarms for SmartRemind — allow “Alarms &amp; reminders”.</string>
+    <string name="assistant_alarm_allow">Allow</string>
+    <string name="voice_prompt">Say your reminder…</string>
+    <!-- Completed screen -->
+    <string name="completed_open">Completed</string>
+    <string name="completed_title">Completed</string>
+    <string name="completed_empty">No completed tasks</string>
+    <string name="completed_at_label">Completed %1$s</string>
+    <string name="action_delete">Delete</string>
+    <string name="completed_clear_all">Clear all</string>
+    <string name="completed_clear_all_confirm_title">Delete all completed tasks?</string>
+    <string name="completed_clear_all_confirm_message">This can\'t be undone.</string>
+    <string name="completed_clear_all_confirm_cancel">Cancel</string>
+    <!-- AI assistant key -->
+    <string name="settings_section_ai">AI assistant</string>
+    <string name="settings_ai_key_label">Gemini API key</string>
+    <string name="settings_ai_key_help">The assistant runs on Google Gemini. Paste your own API key to use it. You can get one free at aistudio.google.com/apikey.</string>
+    <string name="settings_ai_provider">AI provider</string>
+    <string name="settings_ai_provider_gemini">Gemini</string>
+    <string name="settings_ai_provider_deepseek">DeepSeek</string>
+    <string name="settings_ai_key_label_deepseek">DeepSeek API key</string>
+    <string name="settings_ai_key_help_deepseek">The assistant runs on DeepSeek. Paste your own API key to use it. You can get one at platform.deepseek.com.</string>
+    <string name="settings_ai_key_show">Show</string>
+    <string name="settings_ai_key_hide">Hide</string>
+    <string name="apikey_prompt_title">Set up the AI assistant</string>
+    <string name="apikey_prompt_message">SmartRemind\'s assistant runs on Google Gemini. Paste your own API key to use it — you can get one free at aistudio.google.com/apikey.</string>
+    <string name="apikey_prompt_settings_hint">You can add or change this anytime in Settings \u2192 AI assistant.</string>
+    <string name="apikey_prompt_save">Save</string>
+    <string name="apikey_prompt_later">Later</string>
+    <string name="apikey_prompt_later_reminder">You can add your key anytime in Settings \u2192 AI assistant.</string>
+    <string name="list_actions_legend_label">Buttons</string>
+    <string name="help_row_actions">✓ Done (green) — you did it. A one-time reminder moves to Completed; a repeating one moves on to its next time.\n\n→ Skip (red) — not done, but move past it. A one-time reminder moves to Completed (marked skipped); a repeating one jumps to its next time.\n\nSnooze (clock) — hide it for 1 hour, 4 hours or 1 day; it comes back after that. Nothing is lost.\n\nMade a mistake? Tap UNDO in the bar that appears for 5 seconds, or open Completed and tap Restore.</string>
+    <string name="undo_done_message">Done: %1$s</string>
+    <string name="undo_skipped_message">Skipped: %1$s</string>
+    <string name="undo_action">Undo</string>
+    <string name="completed_restore">Restore</string>
+    <string name="completed_restored">Back on the list: %1$s</string>
+    <!-- Lists feature (doc 03) -->
+    <string name="lists_title">Lists</string>
+    <string name="lists_new">New list</string>
+    <string name="lists_empty">No lists yet.\n\nTap + to make one, or ask the assistant below — e.g. \"packing list for 3 days at the sea\" or \"shopping: milk, bread, eggs\".</string>
+    <string name="lists_ai_title">Assistant</string>
+    <string name="lists_ai_hint_all">Ask to create or change a list…</string>
+    <string name="lists_ai_hint_one">Ask to change this list…</string>
+    <string name="lists_name_label">Name</string>
+    <string name="lists_row_empty">Empty</string>
+    <string name="lists_row_all_done">All done ✓</string>
+    <string name="lists_linked_to">⏰ %1$s</string>
+    <string name="lists_progress">%1$d/%2$d</string>
+    <string name="lists_ok">OK</string>
+    <string name="lists_cancel">Cancel</string>
+    <string name="lists_share">Share</string>
+    <string name="lists_more">More</string>
+    <string name="lists_uncheck_all">Uncheck all</string>
+    <string name="lists_clear_done">Remove checked items</string>
+    <string name="lists_rename">Rename</string>
+    <string name="lists_delete">Delete list</string>
+    <string name="lists_delete_confirm_title">Delete this list?</string>
+    <string name="lists_delete_confirm_message">\"%1$s\" will be deleted. Like a deleted task, it stays in your backups.</string>
+    <string name="lists_edit_item">Edit item</string>
+    <string name="lists_item_label">Item</string>
+    <string name="lists_remove_item">Remove item</string>
+    <string name="lists_add_item_hint">Add item</string>
+    <string name="lists_add_item">Add</string>
+    <string name="lists_undo_item_deleted">Removed: %1$s</string>
+    <string name="lists_undo_unchecked">Unchecked all: %1$s</string>
+    <string name="lists_undo_cleared">Checked items removed: %1$s</string>
+    <string name="lists_open">Open list</string>
+    <string name="field_with_list">With a list</string>
+    <string name="help_with_list">Attach a list to this task — things to pack, buy or take. After Save the list opens so you can fill it by hand or ask the assistant (e.g. \"packing list for 5 days in Rome\"). The task row then shows how many items are checked, e.g. 3/12; tap it to open the list.\n\nTurning the switch off detaches the list from the task; the list itself stays in Lists.</string>
+    <string name="detail_open_list">Open %1$d/%2$d</string>
+    <string name="notif_list_empty">The list is empty</string>
+    <string name="notif_list_more">+ %1$d more</string>
+    <!-- Skip dates + assistant reply language (2026-10-07) -->
+    <string name="settings_ai_reply_language">Assistant replies in</string>
+    <string name="settings_ai_reply_language_auto">Same as my message</string>
+    <string name="settings_ai_reply_language_help">Same as my message: the assistant answers in the language you write in. Pick a language to always get answers in it.</string>
+    <string name="field_rec_until">Repeats until %1$s</string>
+    <string name="field_skipped_days">Skipped days</string>
+    <string name="field_skipped_days_none">None — every scheduled day reminds you.</string>
+    <string name="field_skipped_days_add">+ Skip a day</string>
+    <string name="field_skipped_days_remove">Bring this day back</string>
+    <string name="help_skipped_days">Days on which this repeating reminder is cancelled (for example, no lesson that day). The schedule stays the same; only these days are left out. Tap a day to bring it back, then Save. You can also tell the assistant: \"no lesson tomorrow\" or \"skip Tuesday and Thursday next week\".</string>
+</resources>

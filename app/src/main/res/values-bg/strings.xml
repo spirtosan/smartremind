@@ -1,0 +1,440 @@
+<resources>
+    <!-- Brand name, not translated. -->
+    <string name="app_name">SmartRemind</string>
+
+    <!-- Common -->
+    <string name="nav_back">Назад</string>
+    <string name="action_settings">Настройки</string>
+
+    <!-- Quick capture (main screen) -->
+    <string name="capture_hint">Добави задача…</string>
+    <string name="capture_save">Запази</string>
+    <string name="capture_expand">Още опции</string>
+    <string name="capture_collapse">По-малко опции</string>
+    <string name="capture_type_label">Тип</string>
+    <string name="capture_impact_label">Значимост</string>
+    <string name="capture_urgency_label">Спешност</string>
+    <string name="capture_notes_hint">Бележки (незадължително)</string>
+    <string name="capture_tags_label">Етикети</string>
+    <string name="capture_tag_input_hint">Име на етикет</string>
+    <string name="capture_add_tag">Добави етикет</string>
+    <string name="capture_remove_tag">Премахни етикет</string>
+    <string name="capture_cost_label">Разход</string>
+    <string name="capture_pick_date">Избери дата</string>
+    <string name="capture_pick_time">Избери час</string>
+    <string name="capture_clear_date">Изчисти дата</string>
+    <string name="capture_clear_time">Изчисти час</string>
+
+    <!-- Task types: plain-language UI labels (D-38); enum constant names are unrelated wire format (D-34) -->
+    <string name="task_type_event">Събитие</string>
+    <string name="task_type_anniversary">Годишнина (всяка година)</string>
+    <string name="task_type_deadline">Краен срок</string>
+    <string name="task_type_window">Датата още не е известна</string>
+    <string name="task_type_nag">Повтаряй до изпълнение</string>
+    <string name="task_type_recurring">Редовен график</string>
+    <string name="task_type_consumable">Запас / консуматив</string>
+    <string name="task_type_someday">Някой ден (без напомняния)</string>
+
+    <!-- Tag filter -->
+    <string name="tag_filter_all">Всички</string>
+
+    <string name="list_priority_legend_label">Приоритет</string>
+
+    <!-- Main list sections -->
+    <string name="section_overdue">Просрочени</string>
+    <string name="section_today">Днес</string>
+    <string name="section_upcoming">Предстоящи</string>
+    <string name="section_someday">Някой ден</string>
+    <string name="list_empty">Все още няма нищо тук</string>
+
+    <!-- Task item actions -->
+    <string name="action_done">Готово</string>
+    <string name="action_skip">Пропусни</string>
+    <string name="action_snooze">Отложи</string>
+    <string name="action_dismiss">Отхвърли</string>
+    <string name="snoozed_until_label">Отложено до %1$s</string>
+
+    <plurals name="snooze_minutes">
+        <item quantity="one">след %d минута</item>
+        <item quantity="other">след %d минути</item>
+    </plurals>
+    <plurals name="snooze_hours">
+        <item quantity="one">след %d час</item>
+        <item quantity="other">след %d часа</item>
+    </plurals>
+    <plurals name="snooze_days">
+        <item quantity="one">след %d ден</item>
+        <item quantity="other">след %d дни</item>
+    </plurals>
+
+    <!-- Task detail / edit screen -->
+    <string name="detail_title">Редактирай задача</string>
+    <string name="detail_save">Запази</string>
+    <string name="detail_delete">Изтрий</string>
+    <string name="detail_delete_confirm_title">Да изтрия ли тази задача?</string>
+    <string name="detail_delete_confirm_message">Това действие е необратимо.</string>
+    <string name="detail_delete_confirm_confirm">Изтрий</string>
+    <string name="detail_delete_confirm_cancel">Отказ</string>
+    <string name="detail_section_common">Детайли</string>
+    <string name="detail_section_schedule">График</string>
+    <string name="detail_section_recurrence">Повторение</string>
+    <string name="detail_section_consumable">Наличност</string>
+    <string name="detail_section_meter">Брояч</string>
+    <string name="detail_section_tags">Етикети</string>
+
+    <string name="field_title">Заглавие</string>
+    <string name="field_notes">Бележки</string>
+    <!-- M7: per-task alarm mode (D-42) -->
+    <string name="field_alarm_mode">Звъни като аларма</string>
+    <string name="field_impact">Значимост</string>
+    <string name="field_urgency">Спешност</string>
+
+    <!-- D-39: impact/urgency word labels shown with the 0-3 number -->
+    <string name="impact_level_0">Без значение</string>
+    <string name="impact_level_1">Малка</string>
+    <string name="impact_level_2">Важна</string>
+    <string name="impact_level_3">Критична</string>
+    <string name="urgency_level_0">Когато и да е</string>
+    <string name="urgency_level_1">Обичайна</string>
+    <string name="urgency_level_2">Скоро</string>
+    <string name="urgency_level_3">Сега</string>
+    <string name="field_cost">Очакван разход</string>
+    <string name="field_due_date">Дата на падеж</string>
+    <string name="field_due_time">Час (празно = цял ден)</string>
+    <string name="field_not_before">Не преди</string>
+    <string name="field_rec_freq">Честота</string>
+    <string name="field_rec_interval">На всеки (N)</string>
+    <string name="field_rec_anchor">Отправна точка</string>
+    <string name="field_rec_days_of_week">Дни от седмицата</string>
+    <string name="field_rec_day_of_month">Ден от месеца</string>
+    <string name="field_rec_times_of_day">Часове през деня</string>
+    <string name="field_rec_add_time">Добави час</string>
+    <string name="field_rec_end_date">Крайна дата (по избор)</string>
+    <string name="field_nag_interval_hours">Повтаряй на всеки (часове)</string>
+    <string name="field_stock_qty">Налично количество</string>
+    <string name="field_dose_per_intake">Доза на прием</string>
+    <string name="field_restock_lead_days">Напомни преди изчерпване (дни)</string>
+    <string name="field_stock_recorded_at_value">Наличност записана на: %1$s</string>
+    <string name="field_meter_name">Име на брояч</string>
+    <string name="field_meter_interval">Интервал на брояч</string>
+    <string name="field_last_done_meter">Показание при последно изпълнение</string>
+    <string name="field_window_hint">Насока (напр. обикновено сеп.–ноем.)</string>
+
+    <string name="rec_freq_daily">Дневно</string>
+    <string name="rec_freq_weekly">Седмично</string>
+    <string name="rec_freq_monthly">Месечно</string>
+    <string name="rec_freq_yearly">Годишно</string>
+    <string name="rec_anchor_calendar">Календар (фиксиран график)</string>
+    <string name="rec_anchor_completion">Изпълнение (от последно готово)</string>
+
+    <string name="day_mo">Пон</string>
+    <string name="day_tu">Вт</string>
+    <string name="day_we">Ср</string>
+    <string name="day_th">Чет</string>
+    <string name="day_fr">Пет</string>
+    <string name="day_sa">Съб</string>
+    <string name="day_su">Нед</string>
+
+    <string name="reminder_offset_add">Добави напомняне</string>
+    <string name="reminder_offset_at_due">Точно в срока</string>
+    <string name="reminder_offset_mode_before">Преди срока</string>
+    <string name="reminder_offset_mode_at_due">В срока</string>
+    <string name="reminder_offset_amount_label">Брой</string>
+    <string name="reminder_offset_unit_label">Единица</string>
+    <string name="reminder_offset_unit_minutes">Минути</string>
+    <string name="reminder_offset_unit_hours">Часове</string>
+    <string name="reminder_offset_unit_days">Дни</string>
+    <string name="reminder_offset_unit_weeks">Седмици</string>
+    <string name="reminder_offset_before_due_suffix">преди срока</string>
+    <string name="reminder_offset_error_range">Въведете цяло число от 1 до около година</string>
+    <string name="reminder_offset_invalid">Невалидна стойност \"%1$s\" — докоснете за премахване</string>
+
+    <plurals name="reminder_offset_minutes_before">
+        <item quantity="one">%d минута преди срока</item>
+        <item quantity="other">%d минути преди срока</item>
+    </plurals>
+    <plurals name="reminder_offset_hours_before">
+        <item quantity="one">%d час преди срока</item>
+        <item quantity="other">%d часа преди срока</item>
+    </plurals>
+    <plurals name="reminder_offset_days_before">
+        <item quantity="one">%d ден преди срока</item>
+        <item quantity="other">%d дни преди срока</item>
+    </plurals>
+    <plurals name="reminder_offset_weeks_before">
+        <item quantity="one">%d седмица преди срока</item>
+        <item quantity="other">%d седмици преди срока</item>
+    </plurals>
+
+    <!-- Settings screen -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_section_language">Език</string>
+    <string name="lang_system">По подразбиране на системата</string>
+    <string name="settings_section_quiet_hours">Тихи часове</string>
+    <string name="settings_quiet_hours_start_value">Начало: %1$s</string>
+    <string name="settings_quiet_hours_end_value">Край: %1$s</string>
+    <string name="settings_section_defaults">Стойности по подразбиране</string>
+    <string name="settings_default_all_day_time_value">Час за напомняния цял ден: %1$s</string>
+    <string name="settings_currency">Валута</string>
+    <string name="settings_section_snooze">Отлагания</string>
+    <string name="settings_add_snooze_preset">Добави отлагане (минути)</string>
+    <string name="settings_section_reminder_offsets">Напомняния по подразбиране</string>
+
+    <!-- M6 part 1.5: tag management (D-41) -->
+    <string name="settings_section_tags">Етикети</string>
+    <string name="settings_tags_empty">Все още няма етикети</string>
+    <string name="settings_tags_delete_tag">Изтрий етикет</string>
+    <string name="settings_tags_delete_confirm_title">Да изтрия ли #%1$s?</string>
+    <string name="settings_tags_delete_confirm_message">Това ще премахне етикета от всички задачи. Действието е необратимо.</string>
+    <string name="settings_tags_close">Затвори</string>
+    <plurals name="settings_tags_count">
+        <item quantity="one">%d етикет</item>
+        <item quantity="other">%d етикета</item>
+    </plurals>
+
+    <string name="settings_section_backup">Резервно копие</string>
+    <string name="settings_auto_backup">Автоматично резервно копие</string>
+    <string name="settings_auto_backup_subtitle">Дневно резервно копие в избраната от вас папка, пази последните 7</string>
+    <string name="settings_backup_folder_label">Папка за резервни копия:</string>
+    <string name="settings_backup_folder_not_set">Не е зададена — докоснете, за да изберете</string>
+    <string name="settings_backup_folder_value">%1$s</string>
+    <string name="settings_backup_now">Резервно копие сега</string>
+    <string name="settings_backup_now_success">Резервното копие е запазено</string>
+    <string name="settings_backup_now_failure">Резервното копие не бе създадено</string>
+    <string name="settings_backup_no_folder">Първо изберете папка за резервни копия</string>
+    <string name="settings_export_data">Изнасяне на данни</string>
+    <string name="settings_export_success">Изнасянето е запазено</string>
+    <string name="settings_export_failure">Изнасянето не бе успешно</string>
+    <string name="settings_import_data">Внасяне на данни</string>
+    <string name="settings_import_confirm_title">Замяна на всички данни?</string>
+    <string name="settings_import_confirm_message">Това ще замени всичко на устройството с данните от файла. Действието е необратимо.</string>
+    <string name="settings_import_confirm_confirm">Внасяне</string>
+    <string name="settings_import_confirm_cancel">Отказ</string>
+    <string name="settings_import_success">Внасянето завърши</string>
+    <string name="settings_import_failure">Внасянето не бе успешно</string>
+    <string name="settings_import_error_malformed">Този файл не е валидно резервно копие на SmartRemind</string>
+    <string name="settings_import_error_unsupported_schema">Това резервно копие е направено с по-нова версия на приложението</string>
+    <string name="settings_import_error_safety_export_failed">Не бе възможно да се запази предпазно копие — внасянето е отменено</string>
+
+    <plurals name="import_count_tasks">
+        <item quantity="one">%d задача</item>
+        <item quantity="other">%d задачи</item>
+    </plurals>
+    <plurals name="import_count_reminder_rules">
+        <item quantity="one">%d напомняне</item>
+        <item quantity="other">%d напомняния</item>
+    </plurals>
+    <plurals name="import_count_tags">
+        <item quantity="one">%d таг</item>
+        <item quantity="other">%d тага</item>
+    </plurals>
+    <plurals name="import_count_completions">
+        <item quantity="one">%d запис в дневника</item>
+        <item quantity="other">%d записа в дневника</item>
+    </plurals>
+    <plurals name="import_count_meter_readings">
+        <item quantity="one">%d показание на брояч</item>
+        <item quantity="other">%d показания на брояч</item>
+    </plurals>
+
+    <!-- Alarms & notifications (M3 STEP 7) -->
+    <string name="settings_section_alarms_notifications">Аларми и известия</string>
+    <string name="settings_notifications_permission">Разрешение за известия</string>
+    <string name="settings_notifications_granted">Предоставено</string>
+    <string name="settings_notifications_not_granted">Не е предоставено — докоснете, за да разрешите</string>
+    <string name="settings_exact_alarms">Точни аларми</string>
+    <string name="settings_exact_alarms_subtitle">Използва точно време за напомнянията (може да изисква допълнително разрешение)</string>
+    <string name="settings_exact_alarms_needs_grant">Докоснете, за да разрешите в системните настройки</string>
+    <string name="settings_battery_optimization">Оптимизация на батерията</string>
+    <string name="settings_battery_optimization_ignored">Без ограничение</string>
+    <string name="settings_battery_optimization_restricted">Ограничено — докоснете, за да разрешите фонови аларми</string>
+    <string name="settings_default_snooze_duration">Продължителност на отлагане по подразбиране (минути)</string>
+    <string name="settings_default_snooze_duration_value">Текущо: %1$s</string>
+
+    <!-- Notifications (M3) -->
+    <string name="channel_reminders_name">Напомняния</string>
+    <string name="channel_reminders_description">Напомняния за задачи и събития</string>
+    <string name="channel_nag_name">Повтарящи се напомняния</string>
+    <string name="channel_nag_description">Напомняния, които се повтарят до изпълнение</string>
+    <string name="channel_overdue_summary_name">Обобщение на просрочени</string>
+    <string name="channel_overdue_summary_description">Обобщение на напомняния, пропуснати докато устройството е било изключено или в сън</string>
+    <string name="channel_alarm_name">Аларми</string>
+    <string name="channel_alarm_description">Напомняния като аларма — силни, без значение от тихите часове</string>
+    <plurals name="overdue_summary_title">
+        <item quantity="one">%d просрочено напомняне</item>
+        <item quantity="other">%d просрочени напомняния</item>
+    </plurals>
+
+    <!-- M4: WINDOW -> DEADLINE conversion (D-25) -->
+    <string name="detail_section_date_learned">Дата разбрана</string>
+    <string name="detail_date_learned_pick">Избери дата</string>
+    <string name="detail_convert_to_deadline">Преобразувай в краен срок</string>
+
+    <!-- M4: CONSUMABLE restock (D-26) -->
+    <string name="field_remaining_stock_value">Остатък: %1$.1f</string>
+    <string name="field_run_out_date_value">Изчерпва се на: %1$s</string>
+    <string name="detail_restock_action">Зареди отново</string>
+    <string name="detail_restock_dialog_title">Колко купихте?</string>
+    <string name="detail_restock_dialog_hint">Количество</string>
+
+    <!-- M4: main list entry points -->
+    <string name="action_meter_readings">Показания на брояч</string>
+    <string name="action_weekly_review">Седмичен преглед</string>
+
+    <!-- M4: Meter readings screen (D-27) -->
+    <string name="meter_readings_title">Показания на брояч</string>
+    <string name="meter_name_hint">Име на брояч</string>
+    <string name="meter_value_hint">Стойност</string>
+    <string name="meter_add_reading">Добави показание</string>
+    <string name="meter_empty">Все още няма показания</string>
+    <string name="meter_task_delta_value">%1$s — %2$s от последно изпълнение</string>
+    <string name="meter_seed_task_title">Въведи показание на %1$s</string>
+
+    <!-- M4: Weekly review screen (D-28) -->
+    <string name="weekly_review_title">Седмичен преглед</string>
+    <string name="weekly_review_section_someday">Някой ден</string>
+    <string name="weekly_review_section_stale">Занемарени</string>
+    <string name="weekly_review_section_windows">Прозорци</string>
+    <string name="weekly_review_empty">Няма какво да прегледате</string>
+    <string name="weekly_review_archive">Архивирай</string>
+    <string name="weekly_review_task_title">Седмичен преглед</string>
+
+    <!-- M6: contextual help system (D-40) -->
+    <string name="help_close">Затвори</string>
+    <string name="field_type">Тип</string>
+    <string name="field_reminder_offsets">Напомняния</string>
+
+    <string name="help_type_picker_title">Типове задачи</string>
+    <string name="help_type_event">Фиксирана дата и час, за които искате напомняне — среща, обаждане и т.н.</string>
+    <string name="help_type_anniversary">Дата, която се повтаря всяка година, като рожден ден — напомнянията водят към нея всяка година.</string>
+    <string name="help_type_deadline">Твърд краен срок, с напомняния, които зачестяват колкото по-близо е той.</string>
+    <string name="help_type_window">Датата още не е известна: знаете, че предстои краен срок, но не и кога; приложението ви напомня да проверявате и се превръща в Краен срок, щом научите датата.</string>
+    <string name="help_type_nag">Повтаря се често, докато не го отбележите като готово — полезно за неща, които отлагате.</string>
+    <string name="help_type_recurring">Повтаря се по редовен график, като дневни лекарства или поливане на растения на няколко дни.</string>
+    <string name="help_type_consumable">Следи запас, който намалява с времето, и напомня да го попълните, преди да свърши.</string>
+    <string name="help_type_someday">Без дата и без аларми — просто нещо, което да прегледате при седмичния преглед.</string>
+
+    <string name="help_impact">Значимостта е какво ще се случи, ако пропуснете това — по-висока значимост заслужава внимание независимо от времето.</string>
+    <string name="help_urgency">Спешността е колко скоро има значение. Резултатът расте и сам, колкото по-близо е крайният срок.</string>
+
+    <string name="help_reminder_offsets">Всяко напомняне се задейства определено време преди крайния срок. Добавете колкото искате, или изберете „В срока“ за напомняне точно на падежа.</string>
+    <string name="help_not_before">Задачата остава невидима и тиха до тази дата — нищо няма да ви напомни преди нея.</string>
+    <string name="help_recurrence_interval">„На всеки 2“ заедно с ден (напр. петък) означава всеки втори петък. Крайната дата е по избор — тя определя кога спира повторението; оставете я празна за безкрайно повторение.</string>
+    <string name="help_window">Използвайте насоката, за да отбележите приблизително кога обикновено се случва това (напр. „обикновено сеп.–ноем.“). Щом научите точната дата, въведете я по-горе и натиснете „Дата стана известна“, за да я превърнете в Краен срок.</string>
+    <string name="help_meter">Името свързва тази задача с показанията ѝ в екрана Показания на брояч. Интервалът е в същите единици като тези показания. Последно изпълнение е стойността на брояча при последното изпълнение — приблизителна оценка е добре.</string>
+    <string name="help_consumable">Наличност е колко имате в момента. Доза на прием е колко се използва всеки път. Дни предизвестие е колко дни преди изчерпването искате първото напомняне.</string>
+    <string name="help_tags">Етикетите са споделени обозначения като #пазаруване или #вкъщи — докоснете съществуващ, за да го добавите, или въведете ново име, за да създадете.</string>
+    <string name="help_priority_chip">Числото е приоритетният резултат на задачата (0–100): съчетава значимост, спешност и колко близо е крайният срок. Сиво е ниско, синьо е средно, оранжево е високо, а червено е много високо или просрочено.</string>
+    <string name="help_weekly_review">Седмичен преглед на всичко лесно за забравяне: елементи „Някой ден“, задачи, които са се занемарили, и задачи „Прозорец“, чакащи дата. За всяка решете дали да я изпълните, отложите, изтриете или просто оставите за следващия път.</string>
+    <string name="help_alarm_mode">Звъни като будилник вместо обикновено известие — силно, показва се на заключения екран и не зачита тихите часове. Ранните напомняния и (за крайни срокове) ескалиращите напомняния пристигат както обикновено известие.</string>
+
+    <string name="help_settings_quiet_hours">През тези часове няма да прозвучат напомняния; всичко, което е трябвало да се задейства тогава, се доставя веднага след края на тихите часове.</string>
+    <string name="help_settings_reminder_offsets">Това са напомнянията по подразбиране при създаване на ново Събитие, Годишнина или Краен срок — можете да ги промените за всяка задача поотделно.</string>
+    <string name="help_settings_snooze">Това са бързите опции, показани при натискане на Отложи върху напомняне. Продължителността по подразбиране се използва от действието Отложи в известията, което не пита кой вариант да ползва.</string>
+    <string name="help_settings_exact_alarms">Точните аларми се задействат в точната минута; без това Android може да забави напомнянето с няколко минути, за да пести батерия.</string>
+    <string name="help_settings_auto_backup">Автоматично запазва резервно копие на всичко в избраната от вас папка веднъж дневно, като пази последните 7 копия.</string>
+    <!-- Assistant (M-D) -->
+    <string name="assistant_title">Асистент</string>
+    <string name="assistant_open">Асистент</string>
+    <string name="assistant_input_hint">Питайте ме или ми кажете напомняне…</string>
+    <string name="assistant_send">Изпрати</string>
+    <string name="assistant_empty">Кажете ми за какво да ви напомня — с ваши думи.</string>
+    <!-- Theme (in-app switch) -->
+    <string name="settings_section_theme">Тема</string>
+    <string name="theme_system">Системна</string>
+    <string name="theme_light">Светла</string>
+    <string name="theme_dark">Тъмна</string>
+    <string name="meter_readings_explanation">Показанията на измервателите проследяват нещо, измервано с число, като километража на колата. Тогава напомнянето може да настъпи по разстояние, а не само по време — например смяна на маслото на всеки 10 000 км или веднъж годишно. Ако не следите такова нещо, можете да го пренебрегнете.</string>
+    <string name="assistant_voice">Говорете</string>
+    <string name="assistant_new_chat">Нов разговор</string>
+    <string name="assistant_undo">Отмени</string>
+    <string name="assistant_undone">Отменено</string>
+    <string name="assistant_confirm_label">Моля, проверете</string>
+    <string name="assistant_alarm_on">Аларма включена</string>
+    <string name="assistant_alarm_off">Без аларма</string>
+    <string name="assistant_fires_at">Напомняне в %1$s</string>
+    <string name="assistant_wont_ring">Няма да звънне — не е зададен час. Помолете асистента да го поправи.</string>
+    <string name="assistant_alarm_blocked">Телефонът блокира алармите на SmartRemind — разрешете „Аларми и напомняния“.</string>
+    <string name="assistant_alarm_allow">Разреши</string>
+    <string name="voice_prompt">Кажете напомнянето…</string>
+    <!-- Completed screen -->
+    <string name="completed_open">Завършени</string>
+    <string name="completed_title">Завършени</string>
+    <string name="completed_empty">Няма завършени задачи</string>
+    <string name="completed_at_label">Завършена на %1$s</string>
+    <string name="action_delete">Изтрий</string>
+    <string name="completed_clear_all">Изчисти всички</string>
+    <string name="completed_clear_all_confirm_title">Да изтрия ли всички завършени задачи?</string>
+    <string name="completed_clear_all_confirm_message">Това действие е необратимо.</string>
+    <string name="completed_clear_all_confirm_cancel">Отказ</string>
+    <!-- AI assistant key -->
+    <string name="settings_section_ai">AI асистент</string>
+    <string name="settings_ai_key_label">Gemini API ключ</string>
+    <string name="settings_ai_key_help">Асистентът работи с Google Gemini. Поставете собствен API ключ, за да го използвате. Можете да получите безплатен на aistudio.google.com/apikey.</string>
+    <string name="settings_ai_provider">AI доставчик</string>
+    <string name="settings_ai_provider_gemini">Gemini</string>
+    <string name="settings_ai_provider_deepseek">DeepSeek</string>
+    <string name="settings_ai_key_label_deepseek">DeepSeek API ключ</string>
+    <string name="settings_ai_key_help_deepseek">Асистентът работи с DeepSeek. Поставете собствен API ключ, за да го използвате. Можете да получите на platform.deepseek.com.</string>
+    <string name="settings_ai_key_show">Покажи</string>
+    <string name="settings_ai_key_hide">Скрий</string>
+    <string name="apikey_prompt_title">Настройка на AI асистента</string>
+    <string name="apikey_prompt_message">Асистентът на SmartRemind работи с Google Gemini. Поставете собствен API ключ, за да го използвате — можете да получите безплатен на aistudio.google.com/apikey.</string>
+    <string name="apikey_prompt_settings_hint">Можете да го добавите или промените по всяко време в Настройки \u2192 AI асистент.</string>
+    <string name="apikey_prompt_save">Запази</string>
+    <string name="apikey_prompt_later">По-късно</string>
+    <string name="apikey_prompt_later_reminder">Можете да добавите ключа си по всяко време в Настройки \u2192 AI асистент.</string>
+    <string name="list_actions_legend_label">Бутони</string>
+    <string name="help_row_actions">✓ Готово (зелено) — направихте го. Еднократно напомняне отива в Завършени; повтарящо се минава към следващия си час.\n\n→ Пропусни (червено) — не е направено, но го подминавате. Еднократно напомняне отива в Завършени (като пропуснато); повтарящо се прескача към следващия си час.\n\nОтложи (часовник) — скрива го за 1 час, 4 часа или 1 ден; после се връща. Нищо не се губи.\n\nСгрешихте ли? Натиснете „Отмени“ в лентата, която се показва 5 секунди, или отворете Завършени и натиснете „Възстанови“.</string>
+    <string name="undo_done_message">Готово: %1$s</string>
+    <string name="undo_skipped_message">Пропуснато: %1$s</string>
+    <string name="undo_action">Отмени</string>
+    <string name="completed_restore">Възстанови</string>
+    <string name="completed_restored">Отново в списъка: %1$s</string>
+    <!-- Lists feature (doc 03) -->
+    <string name="lists_title">Списъци</string>
+    <string name="lists_new">Нов списък</string>
+    <string name="lists_empty">Още нямате списъци.\n\nНатиснете +, за да създадете, или помолете асистента долу — напр. \"списък за багаж за 3 дни на море\" или \"пазар: мляко, хляб, яйца\".</string>
+    <string name="lists_ai_title">Асистент</string>
+    <string name="lists_ai_hint_all">Създай или промени списък…</string>
+    <string name="lists_ai_hint_one">Промени този списък…</string>
+    <string name="lists_name_label">Име</string>
+    <string name="lists_row_empty">Празен</string>
+    <string name="lists_row_all_done">Всичко е готово ✓</string>
+    <string name="lists_linked_to">⏰ %1$s</string>
+    <string name="lists_progress">%1$d/%2$d</string>
+    <string name="lists_ok">OK</string>
+    <string name="lists_cancel">Отказ</string>
+    <string name="lists_share">Сподели</string>
+    <string name="lists_more">Още</string>
+    <string name="lists_uncheck_all">Размаркирай всички</string>
+    <string name="lists_clear_done">Премахни отметнатите</string>
+    <string name="lists_rename">Преименувай</string>
+    <string name="lists_delete">Изтрий списъка</string>
+    <string name="lists_delete_confirm_title">Да изтрия ли списъка?</string>
+    <string name="lists_delete_confirm_message">„%1$s“ ще бъде изтрит. Както изтритите задачи, остава в резервните копия.</string>
+    <string name="lists_edit_item">Редактирай</string>
+    <string name="lists_item_label">Елемент</string>
+    <string name="lists_remove_item">Премахни</string>
+    <string name="lists_add_item_hint">Добави елемент</string>
+    <string name="lists_add_item">Добави</string>
+    <string name="lists_undo_item_deleted">Премахнато: %1$s</string>
+    <string name="lists_undo_unchecked">Всичко размаркирано: %1$s</string>
+    <string name="lists_undo_cleared">Отметнатите са премахнати: %1$s</string>
+    <string name="lists_open">Отвори списъка</string>
+    <string name="field_with_list">Със списък</string>
+    <string name="help_with_list">Прикачете списък към задачата — какво да вземете, купите или опаковате. След Запази списъкът се отваря, за да го попълните на ръка или с асистента (напр. \"багаж за 5 дни в Рим\"). После редът на задачата показва колко са отметнати, напр. 3/12; докоснете, за да отворите списъка.\n\nИзключването откача списъка от задачата; самият списък остава в Списъци.</string>
+    <string name="detail_open_list">Отвори %1$d/%2$d</string>
+    <string name="notif_list_empty">Списъкът е празен</string>
+    <string name="notif_list_more">+ още %1$d</string>
+    <!-- Skip dates + assistant reply language (2026-10-07) -->
+    <string name="settings_ai_reply_language">Асистентът отговаря на</string>
+    <string name="settings_ai_reply_language_auto">Езика на съобщението ми</string>
+    <string name="settings_ai_reply_language_help">Езика на съобщението ми: асистентът отговаря на езика, на който пишете. Изберете език, за да отговаря винаги на него.</string>
+    <string name="field_rec_until">Повтаря се до %1$s</string>
+    <string name="field_skipped_days">Пропуснати дни</string>
+    <string name="field_skipped_days_none">Няма — напомня всеки насрочен ден.</string>
+    <string name="field_skipped_days_add">+ Пропусни ден</string>
+    <string name="field_skipped_days_remove">Върни този ден</string>
+    <string name="help_skipped_days">Дни, в които това повтарящо се напомняне е отменено (например няма урок този ден). Графикът остава същият; пропускат се само тези дни. Докоснете ден, за да го върнете, после Запази. Може да кажете и на асистента: \"утре няма урок\" или \"пропусни вторник и четвъртък следващата седмица\".</string>
+</resources>
